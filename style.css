@@ -9,6 +9,90 @@ html {
     scroll-behavior: smooth;
 }
 
+/*=====================
+    Controle da fonte
+=======================*/
+
+/* Menu de acessibilidade */
+
+.acessibilidade {
+    position: fixed;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1001;
+
+    display: flex;
+    align-items: center;
+}
+
+/* Botão da seta */
+
+#alternarAcessibilidade {
+    width: 35px;
+    height: 45px;
+
+    border: 2px solid #124A25;
+    border-right: none;
+    border-radius: 10px 0 0 10px;
+
+    background-color: #117919;
+    color: white;
+
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Painel dos controles */
+
+.controle-fonte {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    padding: 12px;
+
+    background-color: white;
+    border: 2px solid #124A25;
+    border-radius: 0 10px 10px 0;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.controle-fonte p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+    color: #124A25;
+}
+
+.controle-fonte button {
+    width: 45px;
+    height: 40px;
+
+    border: none;
+    border-radius: 6px;
+
+    background-color: #117919;
+    color: white;
+
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.controle-fonte button:hover,
+#alternarAcessibilidade:hover {
+    background-color: #124A25;
+}
+
+/* Menu recolhido */
+
+.acessibilidade.fechado .controle-fonte {
+    display: none;
+}
 
 /*==============
     Cabeçalho
