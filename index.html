@@ -7,6 +7,25 @@
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
+        <!--Controle de tamanho da fonte-->
+        <div class="acessibilidade" id="acessibilidade">
+
+            <button id="alternarAcessibilidade"
+                    aria-label="Abrir menu de acessibilidade"
+                    aria-expanded="false">
+                &#9664;
+            </button>
+
+            <div class="controle-fonte" id="controleFonte">
+                <p>Acessibilidade</p>
+
+                <button id="aumentarFonte" aria-label="Aumentar fonte">A+</button>
+                <button id="diminuirFonte" aria-label="Diminuir fonte">A-</button>
+                <button id="resetarFonte" aria-label="Restaurar fonte">A</button>
+            </div>
+
+        </div>
+        
         <header class="cabecalho" id="topo">
 
             <div>
@@ -111,6 +130,15 @@
                     </div>
                     </div>
                 </section>
+            </section>
+            <!--Horário de Coleta-->
+            <section id="data-coleta" class="coleta">
+                <h2>Data e horário de coleta</h2>
+                <div class="informacao-coleta">
+                    <p><strong>Terça e quinta</strong></p>
+                    <p><strong>A partir do 12:30</strong></p>
+                </div>
+                
             </section>
 
             <section id="materiais" class="materiais">
