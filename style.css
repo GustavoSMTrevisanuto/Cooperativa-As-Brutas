@@ -339,6 +339,37 @@ nav a{
     width: max-content;
 }
 
+/*=============
+    Horário
+    de coleta
+================*/
+
+.coleta{
+    margin-top: 100px;
+    text-align: center;
+    padding: 20px;
+    
+}
+.coleta h2{
+    font-size: 50px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: bold;
+    -webkit-text-stroke: 1.5px #124A25;
+}
+.informacao-coleta {
+    border: 2px solid rgb(5, 187, 117);
+    background-color: rgb(5, 187, 117);
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: auto;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
 /*==============
     Materiais
     coletados
@@ -578,6 +609,21 @@ nav a{
             line-height: 1.5;
         }
 
+        /* HORÁRIO DE COLETA */
+        .coleta {
+            margin-top: 60px;
+            padding: 10px;
+        }
+
+        .coleta h2 {
+            font-size: 35px;
+        }
+
+        .informacao-coleta {
+            font-size: 22px;
+            padding: 15px;
+        }
+
         /* MATERIAIS COLETADOS */
         .materiais {
             margin-top: 60px;
@@ -662,6 +708,31 @@ nav a{
             box-sizing: border-box;
             margin: 0 auto 20px;
         }
+
+    /*=================
+        Acessibilidade
+    ===================*/
+
+    #alternarAcessibilidade {
+        width: 30px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    .controle-fonte {
+        padding: 8px;
+        gap: 6px;
+    }
+
+    .controle-fonte button {
+        width: 38px;
+        height: 35px;
+        font-size: 16px;
+    }
+
+    .controle-fonte p {
+        font-size: 12px;
+    }
 }
 
 @media (max-width: 360px) {
