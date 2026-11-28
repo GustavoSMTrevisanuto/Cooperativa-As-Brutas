@@ -442,6 +442,23 @@ nav a{
     width: 1000px;
 }
 
+.ajuda h3{
+    text-align: center;
+}
+.ajuda p{
+    text-align: left;
+}
+.endereco{
+    background-color: white;
+    color: #124A25;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 20px auto 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    width: 500px;
+}
+
 .destaque{
     border: 2px solid green;
     padding: 8px;
@@ -708,7 +725,22 @@ nav a{
             box-sizing: border-box;
             margin: 0 auto 20px;
         }
-
+       .ajuda h3{
+            text-align: center;
+        }
+        .ajuda p{
+            text-align: left;
+        }
+        .endereco{
+            background-color: white;
+            color: #124A25;
+            padding: 10px;
+            border-radius: 10px;
+            margin: 20px auto 0;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            width: 300px;
+        } 
     /*=================
         Acessibilidade
     ===================*/
